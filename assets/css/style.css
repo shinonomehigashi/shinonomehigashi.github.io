@@ -28,6 +28,12 @@
 
 html {
   scroll-behavior: smooth;
+  /* ページの長さで中央揃えの基準が変わらないようにする。 */
+  scrollbar-gutter: stable;
+}
+
+@supports not (scrollbar-gutter: stable) {
+  html { overflow-y: scroll; }
 }
 
 body {
