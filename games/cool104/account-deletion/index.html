@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cool104 アカウントとデータの削除 | ECE GAMES</title>
-  <meta name="description" content="Cool104 の端末データ、アカウント、ランキング記録の削除方法です。">
+  <title>Cool104 データの削除 | ECE GAMES</title>
+  <meta name="description" content="Cool104 の端末データの消去と Google Play Games の記録管理について。">
   <link rel="icon" type="image/png" href="../../../assets/images/favicon.png">
   <link rel="stylesheet" href="../../../assets/css/style.css?v=105">
   <script src="../../../assets/js/site.js" defer></script>
 </head>
 <body
-  data-title-ja="Cool104 アカウントとデータの削除 | ECE GAMES"
-  data-title-en="Cool104 Account and Data Deletion | ECE GAMES"
-  data-desc-ja="Cool104 の端末データ、アカウント、ランキング記録の削除方法です。"
-  data-desc-en="How to delete your Cool104 saves, account and ranking data.">
+  data-title-ja="Cool104 データの削除 | ECE GAMES"
+  data-title-en="Cool104 Data Deletion | ECE GAMES"
+  data-desc-ja="Cool104 の端末データの消去と Google Play Games の記録管理について。"
+  data-desc-en="How to clear Cool104 saves and manage your Google Play Games data.">
   <a class="skip-link" href="#main"><span data-lang="ja">本文へスキップ</span><span data-lang="en">Skip to content</span></a>
 
   <header class="site-header">
@@ -38,28 +38,20 @@
   <main id="main">
     <div class="container doc">
       <p class="small"><a href="../index.html">← <span data-lang="ja">Cool104 の詳細に戻る</span><span data-lang="en">Back to Cool104</span></a></p>
-      <h1 class="page-title"><span data-lang="ja">Cool104 アカウントとデータの削除</span><span data-lang="en">Delete your Cool104 account and data</span></h1>
-      <p class="lead"><span data-lang="ja">ゲームを最初からやり直したい場合は、端末で操作してください。メールの送信は不要です。</span><span data-lang="en">To start over, clear the data on your device. No email is needed.</span></p>
+      <h1 class="page-title"><span data-lang="ja">Cool104 データの削除</span><span data-lang="en">Delete your Cool104 data</span></h1>
+      <p class="lead"><span data-lang="ja">Cool104 専用のアカウント登録や、削除申請のメールは不要です。</span><span data-lang="en">You don’t need a separate Cool104 account or an email request.</span></p>
       <section class="panel deletion-request" aria-labelledby="request">
-        <h2 id="request"><span data-lang="ja">ゲーム内でデータを削除</span><span data-lang="en">Delete data in the game</span></h2>
-        <p><span data-lang="ja">右上の歯車 →「データ削除」→「削除する」の順に選択します。</span><span data-lang="en">Open the gear menu at the top right, select DELETE DATA, then DELETE.</span></p>
-        <p><strong><span data-lang="ja">セーブ、クレジット、購入済みの柄・音源、設定、未送信の記録がこの端末から消えます。元に戻せません。</span><span data-lang="en">This permanently removes saves, credits, unlocked decks and sounds, settings and pending scores from this device.</span></strong></p>
-        <p><span data-lang="ja">ボタンがない版では、Android の設定 → アプリ → Cool104 → ストレージとキャッシュ → ストレージを消去で端末内のデータを削除できます。</span><span data-lang="en">For older versions, use Android Settings → Apps → Cool104 → Storage &amp; cache → Clear storage to remove local data.</span></p>
+        <h2 id="request"><span data-lang="ja">この端末で最初から遊ぶ</span><span data-lang="en">Start over on this device</span></h2>
+        <p><span data-lang="ja">ゲーム画面右上の歯車を開き、<strong>「データ削除」→「削除する」</strong>を選びます。</span><span data-lang="en">Open the gear menu at the top right of the game and select <strong>DELETE DATA → DELETE</strong>.</span></p>
+        <p><span data-lang="ja">この端末のセーブ、クレジット、購入済みの柄・音源、設定、ゲーム内の送信待ち記録が消えます。<strong>元に戻せません。</strong></span><span data-lang="en">This permanently clears local saves, credits, unlocked decks and sounds, settings and scores waiting in the game. <strong>This cannot be undone.</strong></span></p>
+        <p><span data-lang="ja">Google Play Games に送信済みの記録や他の端末のデータは残ります。</span><span data-lang="en">Scores already sent to Google Play Games and data on other devices remain.</span></p>
       </section>
-      <h2><span data-lang="ja">ランキングとアカウントの削除</span><span data-lang="en">Delete your ranking account and scores</span></h2>
-      <p id="offline"><span data-lang="ja">現在の標準版はオンラインランキング未接続です。この版ではランキング用のアカウントは作成されず、記録も送信されません。</span><span data-lang="en">The current standard build has no online ranking connection. It does not create ranking accounts or upload scores.</span></p>
-      <div id="online" hidden>
-        <p><span data-lang="ja">ゲーム内の「データ削除」ではオンライン記録も削除します。アプリがなくても、ここから同じ Play Games プロフィールで本人確認し、Cool104 の Firebase アカウントと全期間・日別・最高所持数の記録を削除できます。確認後すぐに処理を開始します。Web から端末内のデータは消せません。</span><span data-lang="en">In connected builds, DELETE DATA also removes online records. Without the app, verify the same Play Games profile here to delete the Cool104 Firebase account and daily, all-time and credit records. Processing starts on confirmation. This website cannot clear your device.</span></p>
-        <button type="button" id="verify" class="btn btn-primary" disabled><span data-lang="ja">Google で本人確認</span><span data-lang="en">Verify with Google</span></button>
-        <p id="status" role="status"></p>
-        <div id="confirm" hidden>
-          <p><bdi id="profile"></bdi> · <span data-lang="ja">このアカウントと全記録を削除しますか？ 元に戻せません。</span><span data-lang="en">Permanently delete this account and all its scores?</span></p>
-          <button type="button" id="cancel" class="btn btn-outline"><span data-lang="ja">キャンセル</span><span data-lang="en">Cancel</span></button>
-          <button type="button" id="erase" class="btn btn-primary"><span data-lang="ja">削除する</span><span data-lang="en">Delete permanently</span></button>
-        </div>
-      </div>
-      <p><span data-lang="ja">Google アカウントや Play Games プロフィール自体は削除されません。</span><span data-lang="en">Your Google Account and Play Games profile are unaffected.</span></p>
-      <script src="delete.js" defer></script>
+      <h2><span data-lang="ja">削除ボタンがない場合</span><span data-lang="en">If the button is missing</span></h2>
+      <p><span data-lang="ja">Android の「設定」→「アプリ」→「Cool104」→「ストレージとキャッシュ」→「ストレージを消去」で端末内のデータを消去できます。機種によって項目名が異なります。</span><span data-lang="en">In Android Settings, go to Apps → Cool104 → Storage &amp; cache → Clear storage. Labels may vary by device.</span></p>
+      <h2><span data-lang="ja">Google Play Games の記録</span><span data-lang="en">Google Play Games records</span></h2>
+      <p><span data-lang="ja">現在の標準版ではランキングに接続していません。連携版では、Google Play Games がスコアと順位を管理します。ゲーム内やこのサイトから送信済みのスコアを直接削除することはできません。</span><span data-lang="en">The current standard build does not connect to leaderboards. In connected builds, Google Play Games manages scores and ranks. The game and this site cannot directly erase submitted scores.</span></p>
+      <p><span data-lang="ja">連携に使った Google アカウントで、下記の案内をご確認ください。ほかのゲームに影響しないよう、削除を確定する前に対象が Cool104 だけになっているか確認してください。</span><span data-lang="en">Check Google’s instructions using the account you played with. Before confirming any deletion, check that only Cool104 is selected so other games are unaffected.</span></p>
+      <p><a data-lang="ja" href="https://support.google.com/googleplay/answer/9130646?hl=ja">Google ヘルプで Play Games のデータ削除方法を確認する ↗</a><a data-lang="en" href="https://support.google.com/googleplay/answer/9130646?hl=en">View Google’s Play Games data deletion instructions ↗</a></p>
     </div>
   </main>
 
