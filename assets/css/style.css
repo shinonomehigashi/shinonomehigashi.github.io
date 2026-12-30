@@ -826,6 +826,16 @@ h3 {
   margin-top: 4px;
 }
 
+.deletion-request {
+  overflow-wrap: anywhere;
+  border-color: #947747;
+  background: linear-gradient(125deg, #103728, #08140f);
+  --accent: #ffe3a0;
+}
+
+.deletion-request h2 { margin-top: 0; }
+.deletion-request .btn:hover { background: #fff0c3; }
+
 .doc .doc-meta {
   color: var(--muted);
   font-size: 0.88rem;
