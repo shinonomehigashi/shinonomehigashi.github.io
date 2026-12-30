@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ECE GAMES</title>
+  <meta name="description" content="ECE GAMES 公式サイト。ゲーム一覧、各タイトルの詳細、お問い合わせ先を掲載しています。">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/waves.js" defer></script>
+</head>
+<body
+  data-title-ja="ECE GAMES"
+  data-title-en="ECE GAMES"
+  data-desc-ja="ECE GAMES 公式サイト。ゲーム一覧、各タイトルの詳細、お問い合わせ先を掲載しています。"
+  data-desc-en="Official ECE GAMES website. Browse games, view game details and find contact information.">
+  <a class="skip-link" href="#main"><span data-lang="ja">本文へスキップ</span><span data-lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/images/ECE-GAMES-white.png" alt="ECE GAMES" width="2300" height="1060">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main menu">
+        <a href="index.html" aria-current="page"><span data-lang="ja">ホーム</span><span data-lang="en">Home</span></a>
+        <a href="games/index.html"><span data-lang="ja">ゲーム</span><span data-lang="en">Games</span></a>
+        <a href="contact/index.html"><span data-lang="ja">お問い合わせ</span><span data-lang="en">Contact</span></a>
+        <button class="lang-toggle" type="button" data-lang-toggle>
+          <span data-lang="ja">EN</span><span data-lang="en">JA</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <canvas id="pointer-effects" aria-hidden="true"></canvas>
+  <main id="main" class="home">
+    <section class="hero" aria-labelledby="studio">
+      <canvas id="waves" aria-hidden="true"></canvas>
+      <h1 id="studio"><img src="assets/images/ECE-GAMES-white.png" alt="ECE GAMES" width="2300" height="1060"></h1>
+      <a class="scroll" href="#games">SCROLL</a>
+      <button class="motion" type="button" hidden>
+        <span class="pause"><span data-lang="ja">アニメーションを停止</span><span data-lang="en">Pause animation</span></span>
+        <span class="play"><span data-lang="ja">アニメーションを再生</span><span data-lang="en">Play animation</span></span>
+      </button>
+    </section>
+    <div class="container">
+      <section class="section" id="games" aria-labelledby="featured-title">
+        <h2 class="section-title" id="featured-title">
+          <span data-lang="ja">ゲーム一覧</span><span data-lang="en">Games</span>
+        </h2>
+        <article class="panel game-card">
+          <img class="game-card-icon" src="assets/images/games/cool104/app.png" alt="Cool104" width="112" height="112">
+          <div class="game-card-body">
+            <h3>Cool104 <span class="badge badge-coming">Coming Soon</span></h3>
+            <p class="muted">
+              <span data-lang="ja">トランプを使ったメダルゲーム形式のカードゲームです。金銭的価値のない仮想クレジットで無料で遊べます。</span>
+              <span data-lang="en">A medal-game style card game played with standard playing cards. Free to play with virtual credits that have no monetary value.</span>
+            </p>
+            <ul class="game-card-meta">
+              <li>Android</li>
+              <li><span data-lang="ja">無料</span><span data-lang="en">Free</span></li>
+            </ul>
+            <div class="game-card-actions">
+              <a class="btn btn-outline" href="games/cool104/index.html">
+                <span data-lang="ja">詳細を見る</span><span data-lang="en">Learn more</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/ECE-GAMES-white.png" alt="" width="2300" height="1060">
+        <span>© <span id="year">2026</span> ECE GAMES</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer menu">
+        <a href="games/index.html"><span data-lang="ja">ゲーム</span><span data-lang="en">Games</span></a>
+        <a href="contact/index.html"><span data-lang="ja">お問い合わせ</span><span data-lang="en">Contact</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
